@@ -26,9 +26,9 @@
     "zen-observable-ts": "^1.1.0"
   },
   "devDependencies": {
-    "@storybook/addon-links": "^10.4.4",
-    "@storybook/react": "^10.4.4",
-    "@storybook/react-vite": "^10.4.4",
+    "@storybook/addon-links": "^10.6.11",
+    "@storybook/react": "^10.6.11",
+    "@storybook/react-vite": "^10.6.11",
     "@tailwindcss/postcss": "^4.3.0",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
@@ -42,7 +42,7 @@
     "jest-environment-jsdom": "^30",
     "jotai-devtools": "^0.14.0",
     "postcss": "^8.5.10",
-    "storybook": "^10.4.4",
+    "storybook": "^10.6.11",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3",
     "vite": "^8.1.7",
