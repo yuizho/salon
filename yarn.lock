@@ -3155,10 +3155,10 @@ aws-cdk-lib@^2.260.0:
     table "^6.9.0"
     yaml "1.10.3"
 
-aws-cdk@^2.1104.0:
-  version "2.1104.0"
-  resolved "https://registry.yarnpkg.com/aws-cdk/-/aws-cdk-2.1104.0.tgz#ec177d6437698362eebe82bc4b318d85c5a22482"
-  integrity sha512-TGIK2Mpfqi0BA6Np9aJz0d5HAvTxWd17FrwtXlJuwqdQbR9R/IRqsabF6xRAuhFTz7/YrrHHU9H4VK/Xfnh7Vg==
+aws-cdk@^2.1151.0:
+  version "2.1151.0"
+  resolved "https://registry.yarnpkg.com/aws-cdk/-/aws-cdk-2.1151.0.tgz#0e52ec62352229486db5c11be6c2a85f05d66937"
+  integrity sha512-4oR/AQfajnFs5x69z/u6qgsimrG9Wv5feqjCqnhIbdojRqJKnAJBW8lqFgV/+7BWfptKlZyByM/3f33Dgy0D0A==
 
 babel-jest@30.4.1:
   version "30.4.1"
