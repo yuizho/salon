@@ -1,17 +1,24 @@
 version: 2
 updates:
+  # yarn.lock がルートにあるため、workspaces 全体をルートで扱う
+  # target-branch を指定するとセキュリティ更新に groups が効かなくなるため、
+  # 向き先はリポジトリのデフォルトブランチ (develop) に任せる
   - package-ecosystem: "npm"
-    directory: "/frontend"
+    directory: "/"
     schedule:
       interval: "daily"
-    target-branch: "develop"
     cooldown:
       default-days: 7
-
-  - package-ecosystem: "npm"
-    directory: "/backend"
-    schedule:
-      interval: "daily"
-    target-branch: "develop"
-    cooldown:
-      default-days: 7
+    groups:
+      minor-and-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      security-minor-and-patch:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    ignore:
+      # Next.js と ts-jest が TypeScript 7 に未対応のため
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
