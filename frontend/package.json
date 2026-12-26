@@ -21,7 +21,7 @@
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-i18next": "^17.0.7",
+    "react-i18next": "^18.0.3",
     "react-icons": "^5.7.0",
     "zen-observable-ts": "^1.1.0"
   },
