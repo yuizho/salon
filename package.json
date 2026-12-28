@@ -11,7 +11,7 @@
     "devDependencies": {
         "husky": "^9.1.7",
         "lint-staged": "^17.7.0",
-        "@biomejs/biome": "^1.9.4"
+        "@biomejs/biome": "^2.6.11"
     },
     "lint-staged": {
         "*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc}": [
